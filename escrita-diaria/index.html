@@ -44,8 +44,9 @@
     </main>
   </div></div>
   <script src="./analytics-core.js?v=20261029-texts"></script>
-  <script src="./app.js?v=analyses-20261029"></script>
+  <script src="./app.js?v=offline-v1"></script>
   <script src="./challenges.js?v=categories-only-20261029"></script>
   <script src="./analytics.js?v=20261029-texts"></script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{scope:'/escrita-diaria/'}).catch(console.error);</script>
 </body>
 </html>
